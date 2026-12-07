@@ -1056,13 +1056,20 @@ section[id] {
   }
 }
 
-/* PARAGRAPH FONT */
+/* STANDARDISED FONT */
+
+.hopon-hero,
+.hopon-info-strip,
+.hopon-section,
+.hopon-ending {
+  font-family: Arial, Helvetica, sans-serif;
+}
 
 .hopon-section p,
 .hopon-section li,
 .hopon-section td,
 .hopon-section figcaption {
-  font-family: 'Inter', sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 0.95rem;
   line-height: 1.85;
 }
