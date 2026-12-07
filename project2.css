@@ -76,10 +76,11 @@ section[id] {
 }
 
 .p2-hero h1 {
-  font-size: clamp(3.3rem,7vw,6rem);
-  line-height: 1.02;
-  letter-spacing: -.06em;
-  margin: 28px 0 12px;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  line-height: 1.1;
+  letter-spacing: -.055em;
+  margin: 28px 0 0;
+  max-width: 950px;
 }
 
 .p2-hero h1 span {
