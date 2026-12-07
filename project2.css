@@ -707,3 +707,16 @@ section[id] {
   }
 
 }
+
+/* SIMPLIFIED PERSONA DESCRIPTION */
+
+.p2-persona-main > p {
+  color: #52616b;
+  line-height: 1.85;
+  margin: 16px 0;
+  font-size: 0.95rem;
+}
+
+.p2-persona-main h3 {
+  margin: 10px 0 18px;
+}
