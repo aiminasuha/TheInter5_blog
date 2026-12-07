@@ -1,0 +1,1098 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HopOn HCI Project Part 2 - Establishing Requirements by The Inter5.">
+  <title>Project 2 - Establishing Requirements | The Inter5</title>
+
+  <!-- Existing website styles -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project1.css">
+  <link rel="stylesheet" href="project2.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">THE INTER5</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a href="index.html#team">TEAM</a>
+      <a href="deliverables.html" aria-current="page">PROJECTS</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="p2-hero">
+  <div class="container p2-hero-grid">
+    <div>
+      <p class="p2-eyebrow">THE INTER5 / HCI PROJECT</p>
+      <span class="p2-label">PROJECT 2 — ESTABLISHING REQUIREMENTS</span>
+
+      <h1>Understanding <span>the User.</span></h1>
+
+      <p class="p2-tagline">
+        From observation to better interaction.
+      </p>
+
+      <p class="p2-intro">
+        This report explores how passengers currently obtain bus
+        information and identifies user needs that can guide the
+        design of HopOn, an accessible and adaptive bus stop kiosk.
+      </p>
+    </div>
+
+    <div class="p2-hero-art">
+      <span class="p2-art-kicker">PROJECT FOCUS</span>
+      <strong>HOPON</strong>
+      <span>SMARTER JOURNEYS</span>
+      <span class="p2-art-line"></span>
+      <small>COGNITIVE / EMOTION-ADAPTIVE INTERACTION</small>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT INFORMATION -->
+<section class="p2-info-strip">
+  <div class="container p2-info-grid">
+    <div>
+      <small>PROJECT PART</small>
+      <strong>02 / Requirements</strong>
+    </div>
+    <div>
+      <small>PROPOSED PRODUCT</small>
+      <strong>HopOn</strong>
+    </div>
+    <div>
+      <small>METHOD</small>
+      <strong>Task &amp; User Analysis</strong>
+    </div>
+    <div>
+      <small>DESIGN FOCUS</small>
+      <strong>Accessible Bus Information</strong>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+<!-- TABLE OF CONTENTS -->
+<section class="p2-section">
+  <div class="container">
+    <div class="p2-heading">
+      <span>00</span>
+      <div>
+        <p>REPORT GUIDE</p>
+        <h2>Table of Contents</h2>
+      </div>
+    </div>
+
+    <div class="p2-toc">
+      <a href="#task-analysis"><span>01</span><strong>Task Analysis</strong></a>
+      <a href="#task1"><span>02</span><strong>Task 1 — Ticket Kiosk</strong></a>
+      <a href="#task2"><span>03</span><strong>Task 2 — Information Counter</strong></a>
+      <a href="#task3"><span>04</span><strong>Task 3 — Moovit</strong></a>
+      <a href="#design-requirements"><span>05</span><strong>Design Requirements</strong></a>
+      <a href="#user-analysis"><span>06</span><strong>User Analysis</strong></a>
+      <a href="#personas"><span>07</span><strong>Personas</strong></a>
+      <a href="#scenarios"><span>08</span><strong>Scenarios</strong></a>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     SUBMISSION 1: TASK ANALYSIS
+=========================================== -->
+
+<section id="task-analysis" class="p2-section p2-muted">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>01</span>
+      <div>
+        <p>SUBMISSION 1</p>
+        <h2>Gathering Requirements — Task Analysis</h2>
+      </div>
+    </div>
+
+    <div class="p2-content-block">
+      <h3>1. Introduction</h3>
+
+      <p>
+        This task analysis examines three existing systems that
+        passengers can use to obtain public bus information.
+        The selected systems are a self-service ticket kiosk,
+        a bus information counter and the Moovit application.
+        These systems provide different methods for passengers
+        to purchase tickets, obtain travel information and plan
+        their bus journeys.
+      </p>
+
+      <p>
+        Through user observation and the Think Aloud technique,
+        the group aims to understand the steps taken by passengers,
+        the difficulties they encounter and their thoughts while
+        interacting with each existing system. The findings will
+        be used to identify opportunities to improve the proposed
+        HopOn system.
+      </p>
+
+      <div class="p2-task-overview">
+
+        <article>
+          <span>TASK 01</span>
+          <h4>Buy the Cheapest Bus Ticket</h4>
+          <p>System: Self-service ticket kiosk</p>
+          <small>
+            Observation instruction: Use the kiosk to find and
+            purchase the cheapest available bus ticket.
+          </small>
+        </article>
+
+        <article>
+          <span>TASK 02</span>
+          <h4>Ask About Bus Times and Routes</h4>
+          <p>System: Bus information counter</p>
+          <small>
+            Observation instruction: Ask the counter staff
+            about bus timings and routes for a journey.
+          </small>
+        </article>
+
+        <article>
+          <span>TASK 03</span>
+          <h4>Find Stations Along a Route</h4>
+          <p>System: Moovit application</p>
+          <small>
+            Observation instruction: Use Moovit to search
+            for available stations along a selected route.
+          </small>
+        </article>
+
+      </div>
+
+      <p class="p2-note">
+        <strong>Observation note:</strong>
+        Use consistent task instructions for all three
+        participants. Specify the same destination, route
+        or ticket requirements where applicable.
+      </p>
+    </div>
+
+    <div class="p2-content-block">
+      <h3>2. Participants and Observation Videos</h3>
+
+      <p>
+        Three participants representing the target user groups
+        will attempt all three tasks while thinking aloud.
+        Their interactions will be recorded to understand
+        their decision-making processes and difficulties.
+      </p>
+
+      <div class="p2-participant-grid">
+        <article>
+          <span>USER 1</span>
+          <h4>Tourist</h4>
+          <p>[Participant background and description]</p>
+        </article>
+
+        <article>
+          <span>USER 2</span>
+          <h4>Student</h4>
+          <p>[Participant background and description]</p>
+        </article>
+
+        <article>
+          <span>USER 3</span>
+          <h4>Person with Disabilities</h4>
+          <p>[Participant background and description]</p>
+        </article>
+      </div>
+
+      <p class="p2-note">
+        <strong>Think Aloud technique:</strong>
+        Participants will be asked to express what they are
+        thinking, looking at, deciding and experiencing while
+        completing each task.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================
+     HTA TEMPLATE
+     Repeat for all 3 users in each task
+=========================================== -->
+
+<!-- TASK 1 -->
+<section id="task1" class="p2-section">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>02</span>
+      <div>
+        <p>EXISTING SYSTEM 01</p>
+        <h2>Task 1 — Buying the Cheapest Bus Ticket</h2>
+      </div>
+    </div>
+
+    <p class="p2-lead">
+      System observed: Self-service ticket kiosk
+    </p>
+
+    <!-- USER 1 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 1</span>
+        <h3>Tourist</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Buy the cheapest bus ticket
+   1. [Observed action]
+      1.1 [Observed subtask]
+      1.2 [Observed subtask]
+   2. [Observed action]
+   3. [Observed action]
+   4. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>
+              Draw task 0, numbered subtasks and plan
+              based on the actual observation.
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add participant comments, hesitation, confusion and difficulties.]</p>
+      </div>
+    </article>
+
+    <!-- USER 2 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 2</span>
+        <h3>Student</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Buy the cheapest bus ticket
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add the participant's actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <!-- USER 3 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 3</span>
+        <h3>Person with Disabilities</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Buy the cheapest bus ticket
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add the participant's actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <div class="p2-findings">
+      <h3>Findings from the HTAs for Task 1</h3>
+      <p>
+        [Compare the three participants' steps. Discuss differences,
+        repeated actions, hesitation, errors, information needs and
+        comments from the Think Aloud sessions. Identify which steps
+        could be simplified in HopOn.]
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TASK 2 -->
+<section id="task2" class="p2-section p2-muted">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>03</span>
+      <div>
+        <p>EXISTING SYSTEM 02</p>
+        <h2>Task 2 — Checking Bus Times and Routes</h2>
+      </div>
+    </div>
+
+    <p class="p2-lead">
+      System observed: Bus information counter
+    </p>
+
+    <!-- USER 1 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 1</span>
+        <h3>Tourist</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Ask staff about bus times and routes
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <!-- USER 2 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 2</span>
+        <h3>Student</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Ask staff about bus times and routes
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <!-- USER 3 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 3</span>
+        <h3>Person with Disabilities</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Ask staff about bus times and routes
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <div class="p2-findings">
+      <h3>Findings from the HTAs for Task 2</h3>
+      <p>
+        [Compare how participants approach the staff member,
+        explain their destination, ask follow-up questions
+        and understand the information received. Only include
+        steps and issues that were actually observed.]
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TASK 3 -->
+<section id="task3" class="p2-section">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>04</span>
+      <div>
+        <p>EXISTING SYSTEM 03</p>
+        <h2>Task 3 — Finding Stations Along a Route</h2>
+      </div>
+    </div>
+
+    <p class="p2-lead">
+      System observed: Moovit website/application
+    </p>
+
+    <!-- USER 1 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 1</span>
+        <h3>Tourist</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Find stations along a selected route
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <!-- USER 2 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 2</span>
+        <h3>Student</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Find stations along a selected route
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <!-- USER 3 -->
+    <article class="p2-hta-card">
+      <div class="p2-card-top">
+        <span>PARTICIPANT 3</span>
+        <h3>Person with Disabilities</h3>
+      </div>
+
+      <p>
+        <strong>Observation video:</strong>
+        <a href="#" class="p2-placeholder-link">[Add video URL]</a>
+      </p>
+
+      <div class="p2-two-col">
+        <div>
+          <h4>Textual HTA</h4>
+          <pre class="hta-text">0. Find stations along a selected route
+   1. [Observed action]
+   2. [Observed action]
+   3. [Observed action]
+
+Plan 0: [Describe the order
+and conditions observed.]</pre>
+        </div>
+
+        <div>
+          <h4>HTA Diagram</h4>
+          <div class="hta-diagram-placeholder">
+            <strong>Insert HTA diagram here</strong>
+            <span>Draw the actual task hierarchy and plan.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-observation-notes">
+        <h4>Thinking-aloud notes</h4>
+        <p>[Add actual comments and observed difficulties.]</p>
+      </div>
+    </article>
+
+    <div class="p2-findings">
+      <h3>Findings from the HTAs for Task 3</h3>
+      <p>
+        [Compare how participants search for a route, locate stops,
+        interpret route details and confirm that they have selected
+        the correct journey. Discuss actual think-aloud comments
+        and observed issues.]
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================
+     DESIGN REQUIREMENTS
+=========================================== -->
+
+<section id="design-requirements" class="p2-section p2-muted">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>05</span>
+      <div>
+        <p>FROM OBSERVATION TO DESIGN</p>
+        <h2>Design Requirements</h2>
+      </div>
+    </div>
+
+    <p class="p2-lead">
+      Translate the findings from all nine HTAs and the
+      Think Aloud sessions into requirements for HopOn.
+    </p>
+
+    <div class="p2-table-wrap">
+      <table class="p2-table">
+        <thead>
+          <tr>
+            <th>Observation / User Need</th>
+            <th>What to Keep</th>
+            <th>What to Improve or Redesign</th>
+            <th>HopOn Design Requirement</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>[Finding from Task 1]</td>
+            <td>[Useful existing step]</td>
+            <td>[Problematic or unnecessary step]</td>
+            <td>[Requirement for ticket/travel information interface]</td>
+          </tr>
+
+          <tr>
+            <td>[Finding from Task 2]</td>
+            <td>[Useful part of staff interaction]</td>
+            <td>[Information or assistance gap]</td>
+            <td>[Requirement for MaCGUIVER/guidance]</td>
+          </tr>
+
+          <tr>
+            <td>[Finding from Task 3]</td>
+            <td>[Useful route-search feature]</td>
+            <td>[Difficult navigation or unclear information]</td>
+            <td>[Requirement for route and stop display]</td>
+          </tr>
+
+          <tr>
+            <td>[Accessibility finding]</td>
+            <td>[Existing accessible interaction]</td>
+            <td>[Barrier experienced by participant]</td>
+            <td>[Voice, visual, physical or simplified interaction requirement]</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="p2-findings">
+      <h3>Discussion of Design Requirements</h3>
+      <p>
+        [Explain which existing processes should be retained,
+        removed or redesigned in HopOn. Link every proposed
+        requirement to an observation or participant comment.
+        Include how the system should offer optional assistance
+        without assuming a person's emotional state.]
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================
+     SUBMISSION 2: USER ANALYSIS
+=========================================== -->
+
+<section id="user-analysis" class="p2-section">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>06</span>
+      <div>
+        <p>SUBMISSION 2</p>
+        <h2>Gathering Requirements — User Analysis</h2>
+      </div>
+    </div>
+
+    <div class="p2-content-block">
+      <h3>1. Proposed Tasks</h3>
+
+      <p>
+        The following are the proposed tasks that users will be
+        able to perform using HopOn. These tasks represent the
+        main functions of the proposed system.
+      </p>
+
+      <div class="p2-task-overview">
+
+        <article>
+          <span>PROPOSED TASK 01</span>
+          <h4>Find a Bus Route and Estimated Arrival Time</h4>
+          <p>
+            View route options, bus location and estimated
+            arrival information.
+          </p>
+        </article>
+
+        <article>
+          <span>PROPOSED TASK 02</span>
+          <h4>Check Bus Seat Availability</h4>
+          <p>
+            Check the estimated number or status of available
+            seats before boarding.
+          </p>
+        </article>
+
+        <article>
+          <span>PROPOSED TASK 03</span>
+          <h4>Request Personalised Assistance from MaCGUIVER</h4>
+          <p>
+            Ask for voice guidance or choose simplified,
+            step-by-step assistance.
+          </p>
+        </article>
+
+      </div>
+
+      <p class="p2-note">
+        These are proposed HopOn tasks, not the same as the
+        three observation tasks in the Task Analysis section.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==========================================
+     PERSONAS
+=========================================== -->
+
+<section id="personas" class="p2-section p2-muted">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>07</span>
+      <div>
+        <p>UNDERSTANDING THE USERS</p>
+        <h2>User Personas</h2>
+      </div>
+    </div>
+
+    <p class="p2-lead">
+      Create one persona for each target user group from
+      Project Part 1. Use observation findings and an
+      empathy map to support each profile.
+    </p>
+
+    <!-- PERSONA 1 -->
+    <article class="p2-persona">
+      <div class="p2-persona-photo">
+        <span>ADD<br>PERSONA<br>IMAGE</span>
+      </div>
+
+      <div class="p2-persona-main">
+        <span class="p2-persona-label">PERSONA 01 / TOURIST</span>
+        <h3>[Persona name]</h3>
+
+        <p class="p2-persona-quote">
+          “[Add a short quote that reflects this persona's travel needs.]”
+        </p>
+
+        <p>
+          <strong>Profile:</strong>
+          [Age range, occupation/background, travel habits
+          and relevant characteristics.]
+        </p>
+
+        <div class="p2-persona-grid">
+          <div>
+            <h4>Motivation</h4>
+            <p>[What motivates this person to use public transport?]</p>
+          </div>
+          <div>
+            <h4>Skills</h4>
+            <p>[Relevant language, smartphone and technology skills.]</p>
+          </div>
+          <div>
+            <h4>Goals</h4>
+            <p>[What does this person want to achieve?]</p>
+          </div>
+          <div>
+            <h4>Pains</h4>
+            <p>[What difficulties or frustrations do they experience?]</p>
+          </div>
+          <div>
+            <h4>Gains</h4>
+            <p>[What benefits or outcomes would make the journey better?]</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PERSONA 2 -->
+    <article class="p2-persona">
+      <div class="p2-persona-photo">
+        <span>ADD<br>PERSONA<br>IMAGE</span>
+      </div>
+
+      <div class="p2-persona-main">
+        <span class="p2-persona-label">PERSONA 02 / STUDENT</span>
+        <h3>[Persona name]</h3>
+
+        <p class="p2-persona-quote">
+          “[Add a short quote that reflects this persona's travel needs.]”
+        </p>
+
+        <p>
+          <strong>Profile:</strong>
+          [Age range, education level, daily travel routine
+          and relevant characteristics.]
+        </p>
+
+        <div class="p2-persona-grid">
+          <div>
+            <h4>Motivation</h4>
+            <p>[What motivates this person to use public transport?]</p>
+          </div>
+          <div>
+            <h4>Skills</h4>
+            <p>[Relevant route-planning and technology skills.]</p>
+          </div>
+          <div>
+            <h4>Goals</h4>
+            <p>[What does this person want to achieve?]</p>
+          </div>
+          <div>
+            <h4>Pains</h4>
+            <p>[What difficulties or frustrations do they experience?]</p>
+          </div>
+          <div>
+            <h4>Gains</h4>
+            <p>[What benefits or outcomes would make the journey better?]</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PERSONA 3 -->
+    <article class="p2-persona">
+      <div class="p2-persona-photo">
+        <span>ADD<br>PERSONA<br>IMAGE</span>
+      </div>
+
+      <div class="p2-persona-main">
+        <span class="p2-persona-label">
+          PERSONA 03 / PERSON WITH DISABILITIES
+        </span>
+
+        <h3>[Persona name]</h3>
+
+        <p class="p2-persona-quote">
+          “[Add a short quote that reflects this persona's travel needs.]”
+        </p>
+
+        <p>
+          <strong>Profile:</strong>
+          [Describe the persona's relevant access needs,
+          travel habits and preferred ways of receiving
+          information. Avoid treating all disabilities
+          as having the same needs.]
+        </p>
+
+        <div class="p2-persona-grid">
+          <div>
+            <h4>Motivation</h4>
+            <p>[What motivates this person to travel independently?]</p>
+          </div>
+          <div>
+            <h4>Skills</h4>
+            <p>[Relevant technology skills and preferred interaction methods.]</p>
+          </div>
+          <div>
+            <h4>Goals</h4>
+            <p>[What does this person want to achieve?]</p>
+          </div>
+          <div>
+            <h4>Pains</h4>
+            <p>[What accessibility barriers do they experience?]</p>
+          </div>
+          <div>
+            <h4>Gains</h4>
+            <p>[What would make the journey more accessible and comfortable?]</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ==========================================
+     SCENARIOS
+=========================================== -->
+
+<section id="scenarios" class="p2-section">
+  <div class="container">
+
+    <div class="p2-heading">
+      <span>08</span>
+      <div>
+        <p>USER-CENTRED DESIGN</p>
+        <h2>Task Scenarios</h2>
+      </div>
+    </div>
+
+    <p class="p2-lead">
+      Each scenario describes the persona, situation and task
+      they want to complete using HopOn. Each scenario should
+      contain approximately two paragraphs.
+    </p>
+
+    <!-- SCENARIO 1 -->
+    <article class="p2-scenario">
+      <span>SCENARIO 01 / PERSONA 01</span>
+      <h3>Find a Bus Route and Estimated Arrival Time</h3>
+
+      <p>
+        <strong>Situation:</strong>
+        [Describe where the tourist is, where they want to go,
+        why they are using the bus and what information they need.]
+      </p>
+
+      <p>
+        <strong>Scenario:</strong>
+        [Narrate how the tourist uses HopOn to select a language,
+        enter or select a destination, review route options and
+        check the estimated arrival time. Include any assistance
+        they expect from MaCGUIVER.]
+      </p>
+    </article>
+
+    <!-- SCENARIO 2 -->
+    <article class="p2-scenario">
+      <span>SCENARIO 02 / PERSONA 02</span>
+      <h3>Check Bus Seat Availability</h3>
+
+      <p>
+        <strong>Situation:</strong>
+        [Describe the student's schedule, destination and reason
+        for checking seat availability before boarding.]
+      </p>
+
+      <p>
+        <strong>Scenario:</strong>
+        [Narrate how the student uses HopOn to select a route,
+        view approaching buses and check seat availability
+        before deciding which bus to take.]
+      </p>
+    </article>
+
+    <!-- SCENARIO 3 -->
+    <article class="p2-scenario">
+      <span>SCENARIO 03 / PERSONA 03</span>
+      <h3>Request Personalised Assistance from MaCGUIVER</h3>
+
+      <p>
+        <strong>Situation:</strong>
+        [Describe the person's access needs, travel destination
+        and the difficulty they may encounter when using a
+        conventional bus information display.]
+      </p>
+
+      <p>
+        <strong>Scenario:</strong>
+        [Narrate how the person chooses a suitable interaction
+        method, requests voice or simplified guidance, receives
+        bus information and confirms the next step independently.]
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ENDING -->
+<section class="p2-ending">
+  <div class="container">
+    <p>THE INTER5 / PROJECT 2</p>
+
+    <h2>
+      Better understanding.<br>
+      Better interaction.
+    </h2>
+
+    <p>
+      Establishing user requirements for HopOn through
+      task analysis, observation and user-centred design.
+    </p>
+
+    <a href="deliverables.html" class="hopon-button">
+      ← Back to Project Deliverables
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>2026/2027 THE INTER5</span>
+    <span>HCI PROJECT 2 — ESTABLISHING REQUIREMENTS</span>
+  </div>
+</footer>
+
+</body>
+</html>
