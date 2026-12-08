@@ -747,12 +747,15 @@ section[id] {
   margin: 10px 0 18px;
 }
 
-
 /* HTA TASK NAVIGATION */
 
 .p2-hta-navigation {
-  padding: 30px 0 45px;
-  background: var(--p2-light);
+  padding: 0;
+  margin-top: 0;
+}
+
+#hta .p2-heading {
+  margin-bottom: 22px;
 }
 
 .p2-hta-navigation .p2-toc {
@@ -760,7 +763,7 @@ section[id] {
 }
 
 .p2-hta-navigation .p2-toc a {
-  min-height: 105px;
+  min-height: 90px;
   align-items: flex-start;
 }
 
