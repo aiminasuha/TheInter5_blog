@@ -746,3 +746,38 @@ section[id] {
 .p2-persona-main h3 {
   margin: 10px 0 18px;
 }
+
+
+/* HTA TASK NAVIGATION */
+
+.p2-hta-navigation {
+  padding: 30px 0 45px;
+  background: var(--p2-light);
+}
+
+.p2-hta-navigation .p2-toc {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.p2-hta-navigation .p2-toc a {
+  min-height: 105px;
+  align-items: flex-start;
+}
+
+.p2-hta-navigation .p2-toc strong {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.p2-hta-navigation .p2-toc small {
+  color: #71808a;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+@media(max-width:650px) {
+  .p2-hta-navigation .p2-toc {
+    grid-template-columns: 1fr;
+  }
+}
