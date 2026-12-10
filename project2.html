@@ -205,16 +205,24 @@
       <div class="p2-two-col">
         <div>
           <h4>Textual HTA</h4>
-          <pre class="hta-text">0. Buy the cheapest bus ticket
-   1. [Observed action]
-      1.1 [Observed subtask]
-      1.2 [Observed subtask]
-   2. [Observed action]
-   3. [Observed action]
-   4. [Observed action]
+          <pre class="hta-text">0. Got to the self-service ticket kiosk to buy the cheapest bus ticket
+   1. Walk to the self-service ticket kiosk
+   2. Enter jouney details
+      2.1 Select departure stop
+      2.2 Select destination
+      2.3 Select date and time
+   3. Compare ticket prices and select the cheapest
+      3.1 View available tickets
+      3.2 Compare lowest prices
+      3.3 Choose cheapest suitable ticket
+   4. Review summary and pay
+   5. Collect bus ticket
 
-Plan 0: [Describe the order
-and conditions observed.]</pre>
+Plan 0: Do 1,2,3,4 and 5 in sequence
+          If details are wrong, return to 2
+          If the fare needs to change, return to 3
+Plan 2: Do 2.1, 2.2 and 2.3 in sequence
+Plan 3: Do 3.1, 3.2 and 3.3 in sequence</pre>
         </div>
 
         <div>
