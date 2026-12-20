@@ -1,0 +1,1038 @@
+
+/* ==========================================
+   PROJECT 3 — CONCEPTUAL & PHYSICAL DESIGN
+   THE INTER5 | HCI PROJECT
+========================================== */
+
+
+/* ==========================================
+   01. PROJECT COLOURS
+========================================== */
+
+:root {
+  --p3-black: #0a111b;
+  --p3-dark: #172433;
+  --p3-green: #b7f27a;
+  --p3-cyan: #55dce5;
+  --p3-white: #ffffff;
+  --p3-light: #f2f7f8;
+  --p3-border: #d8e3e8;
+  --p3-text: #343f4b;
+  --p3-muted-text: #71808a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 25px;
+}
+
+img {
+  max-width: 100%;
+}
+
+
+/* ==========================================
+   02. HERO SECTION
+========================================== */
+
+.p3-hero {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 85% 25%,
+      rgba(85,220,229,.15),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      var(--p3-black),
+      var(--p3-dark)
+    );
+
+  color: var(--p3-white);
+  padding: 95px 0;
+}
+
+.p3-hero-inner {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 65px;
+  align-items: center;
+
+  position: relative;
+  z-index: 2;
+}
+
+.p3-hero-content {
+  max-width: 720px;
+}
+
+.p3-eyebrow {
+  color: #aab6c0;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .17em;
+}
+
+.p3-project-label {
+  display: inline-block;
+
+  border: 1px solid #71808a;
+  border-radius: 30px;
+
+  padding: 8px 15px;
+  margin-top: 16px;
+
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.p3-hero h1 {
+  font-size: clamp(2.8rem,6.5vw,5.5rem);
+  line-height: 1.06;
+  letter-spacing: -.06em;
+
+  margin: 28px 0;
+}
+
+.p3-hero h1 span {
+  color: var(--p3-green);
+}
+
+.p3-hero-description {
+  max-width: 580px;
+
+  color: #c7d0d8;
+  line-height: 1.85;
+  font-size: 1rem;
+}
+
+.p3-hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+
+  margin-top: 25px;
+  padding: 13px 21px;
+
+  background: var(--p3-green);
+  color: var(--p3-black);
+
+  border-radius: 5px;
+  text-decoration: none;
+
+  font-weight: 800;
+  font-size: .85rem;
+
+  transition: transform .25s, background .25s;
+}
+
+.p3-hero-button:hover {
+  background: #c9ff96;
+  transform: translateY(-3px);
+}
+
+.p3-hero-button span {
+  font-size: 1.2rem;
+}
+
+
+/* HERO DECORATIONS */
+
+.p3-hero-decoration {
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.p3-decoration-one {
+  width: 450px;
+  height: 450px;
+  right: -150px;
+  top: -180px;
+}
+
+.p3-decoration-two {
+  width: 300px;
+  height: 300px;
+  right: -75px;
+  top: -105px;
+}
+
+
+/* HERO DESIGN PAPER */
+
+.p3-hero-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  padding: 25px;
+
+  border: 1px solid #455563;
+  border-radius: 14px;
+
+  background: rgba(255,255,255,.035);
+
+  transform: rotate(1deg);
+}
+
+.p3-art-label,
+.p3-art-note {
+  color: #aab6c0;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.p3-art-paper {
+  width: 100%;
+  max-width: 330px;
+  min-height: 300px;
+
+  background: #f4f7f4;
+  color: var(--p3-black);
+
+  padding: 25px;
+  border-radius: 4px;
+
+  box-shadow: 8px 12px 25px rgba(0,0,0,.2);
+
+  transform: rotate(-2deg);
+}
+
+.p3-paper-number {
+  color: #71808a;
+  font-size: .7rem;
+  font-weight: 800;
+}
+
+.p3-sketch-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin: 30px 0;
+}
+
+.p3-sketch-lines span {
+  height: 7px;
+  width: 85%;
+
+  background: #cbd6d5;
+  border-radius: 10px;
+}
+
+.p3-sketch-lines span:nth-child(2) {
+  width: 65%;
+}
+
+.p3-sketch-lines span:nth-child(3) {
+  width: 75%;
+}
+
+.p3-sketch-lines span:nth-child(4) {
+  width: 45%;
+}
+
+.p3-sketch-box {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.p3-sketch-box div {
+  height: 75px;
+
+  border: 2px dashed #91a49e;
+  border-radius: 5px;
+
+  background: rgba(183,242,122,.18);
+}
+
+.p3-paper-caption {
+  display: block;
+
+  margin-top: 25px;
+
+  color: #65756f;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+
+/* ==========================================
+   03. PROJECT INFORMATION STRIP
+========================================== */
+
+.p3-info-strip {
+  background: var(--p3-green);
+  padding: 22px 0;
+}
+
+.p3-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 12px;
+}
+
+.p3-info-grid > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+
+  min-height: 85px;
+  padding: 15px;
+
+  background: var(--p3-black);
+  color: white;
+
+  border-radius: 7px;
+}
+
+.p3-info-grid span {
+  color: var(--p3-green);
+
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+
+.p3-info-grid strong {
+  font-size: .88rem;
+  line-height: 1.4;
+}
+
+
+/* ==========================================
+   04. GENERAL SECTIONS
+========================================== */
+
+.p3-section {
+  padding: 80px 0;
+}
+
+.p3-muted {
+  background: var(--p3-light);
+}
+
+.p3-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 25px;
+
+  padding-bottom: 22px;
+  margin-bottom: 30px;
+
+  border-bottom: 1px solid var(--p3-border);
+}
+
+.p3-section-number,
+.p3-item-label {
+  color: #72828d;
+
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.p3-section-heading h2 {
+  margin: 8px 0 0;
+
+  font-size: clamp(2rem,4.5vw,3.3rem);
+  line-height: 1.1;
+  letter-spacing: -.05em;
+
+  color: var(--p3-black);
+}
+
+.p3-section-side-label {
+  color: #87939b;
+
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-align: right;
+}
+
+.p3-intro {
+  max-width: 850px;
+
+  color: #596773;
+  font-size: .98rem;
+  line-height: 1.85;
+
+  margin: 0 0 35px;
+}
+
+
+/* ==========================================
+   05. TABLE OF CONTENTS
+========================================== */
+
+.p3-toc-section {
+  background: #ffffff;
+}
+
+.p3-toc-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 13px;
+}
+
+.p3-toc-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 19px 20px;
+
+  background: #fff;
+  border: 1px solid var(--p3-border);
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  transition:
+    transform .2s,
+    background .2s,
+    box-shadow .2s;
+}
+
+.p3-toc-card:hover {
+  background: #eff8e8;
+  transform: translateY(-3px);
+
+  box-shadow: 0 7px 18px rgba(20,40,55,.06);
+}
+
+.p3-toc-card > span {
+  display: grid;
+  place-items: center;
+
+  min-width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+
+  background: var(--p3-black);
+  color: var(--p3-green);
+
+  font-size: .72rem;
+  font-weight: 800;
+}
+
+.p3-toc-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.p3-toc-card strong {
+  font-size: .95rem;
+}
+
+.p3-toc-card small {
+  color: #75818a;
+  font-size: .77rem;
+}
+
+.p3-toc-card b {
+  color: #71808a;
+  font-size: 1.1rem;
+}
+
+
+/* ==========================================
+   06. STORYBOARDS
+========================================== */
+
+.p3-showcase {
+  background: #fff;
+
+  border: 1px solid var(--p3-border);
+  border-radius: 12px;
+
+  padding: 25px;
+  margin: 25px 0;
+
+  box-shadow: 0 5px 18px rgba(20,40,55,.035);
+}
+
+.p3-showcase-header,
+.p3-wireframe-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding-bottom: 17px;
+  margin-bottom: 20px;
+
+  border-bottom: 1px solid var(--p3-border);
+}
+
+.p3-showcase-header h3,
+.p3-wireframe-header h3 {
+  margin: 7px 0 0;
+
+  font-size: 1.45rem;
+  letter-spacing: -.025em;
+}
+
+.p3-task-number {
+  display: grid;
+  place-items: center;
+
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  background: #eaf5e3;
+  color: #527c36;
+
+  border-radius: 50%;
+
+  font-weight: 800;
+  font-size: .85rem;
+}
+
+
+/* ==========================================
+   07. FULL-SIZE IMAGES
+========================================== */
+
+.p3-full-image {
+  margin: 0;
+
+  background: #f5f7f8;
+  border: 1px solid var(--p3-border);
+  border-radius: 7px;
+
+  overflow: hidden;
+}
+
+.p3-full-image img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  background: #fff;
+}
+
+.p3-full-image figcaption {
+  padding: 12px 16px;
+
+  background: #f5f7f8;
+
+  color: #71808a;
+  font-size: .76rem;
+  line-height: 1.5;
+
+  border-top: 1px solid var(--p3-border);
+}
+
+
+/* ==========================================
+   08. CRAZY 8 SKETCH GALLERY
+========================================== */
+
+.p3-sketch-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 22px;
+}
+
+.p3-sketch-card {
+  min-width: 0;
+
+  background: #fff;
+  border: 1px solid var(--p3-border);
+  border-radius: 10px;
+
+  padding: 17px;
+
+  box-shadow: 0 5px 18px rgba(20,40,55,.035);
+
+  transition:
+    transform .25s,
+    box-shadow .25s;
+}
+
+.p3-sketch-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(20,40,55,.08);
+}
+
+.p3-sketch-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding-bottom: 13px;
+  margin-bottom: 14px;
+
+  border-bottom: 1px solid var(--p3-border);
+
+  color: #71808a;
+
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.p3-sketch-image {
+  margin: 0;
+
+  background: #f4f7f8;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.p3-sketch-image img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  background: #fff;
+}
+
+.p3-sketch-image figcaption {
+  padding: 10px 12px;
+
+  color: #71808a;
+  font-size: .72rem;
+
+  border-top: 1px solid var(--p3-border);
+}
+
+.p3-sketch-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding-top: 14px;
+}
+
+.p3-sketch-card-footer strong {
+  font-size: .9rem;
+}
+
+.p3-sketch-card-footer span {
+  color: #7c8992;
+  font-size: .7rem;
+}
+
+
+/* ==========================================
+   09. VOTED DESIGN
+========================================== */
+
+.p3-voted-card {
+  background: #fff;
+
+  border: 1px solid var(--p3-border);
+  border-radius: 12px;
+
+  padding: 25px;
+
+  box-shadow: 0 8px 25px rgba(20,40,55,.045);
+}
+
+.p3-voted-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 20px;
+
+  color: #71808a;
+
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.p3-selected-label {
+  background: #eaf5e3;
+  color: #527c36;
+
+  padding: 7px 12px;
+  border-radius: 30px;
+
+  font-size: .62rem;
+}
+
+.p3-voted-image {
+  border: 1px solid var(--p3-border);
+}
+
+.p3-voted-caption {
+  padding: 25px 5px 5px;
+}
+
+.p3-voted-caption > span {
+  color: #71808a;
+
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.p3-voted-caption h3 {
+  margin: 8px 0;
+
+  font-size: clamp(1.5rem,3vw,2.2rem);
+  letter-spacing: -.04em;
+}
+
+.p3-voted-caption p {
+  max-width: 700px;
+
+  color: #596773;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+
+/* ==========================================
+   10. WIREFRAMES
+========================================== */
+
+.p3-wireframe-card {
+  background: #fff;
+
+  border: 1px solid var(--p3-border);
+  border-radius: 12px;
+
+  padding: 25px;
+  margin: 25px 0;
+
+  box-shadow: 0 5px 18px rgba(20,40,55,.035);
+}
+
+.p3-wireframe-description {
+  background: #f5f8f8;
+
+  border-left: 4px solid var(--p3-cyan);
+  border-radius: 5px;
+
+  padding: 18px 20px;
+  margin-top: 20px;
+}
+
+.p3-wireframe-description h4 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.p3-wireframe-description p {
+  margin: 0;
+
+  color: #596773;
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+
+/* ==========================================
+   11. DESIGN JUSTIFICATION
+========================================== */
+
+.p3-justification-card {
+  display: grid;
+  grid-template-columns: 65px minmax(0,1fr);
+  gap: 22px;
+
+  background: #fff;
+
+  border: 1px solid var(--p3-border);
+  border-radius: 10px;
+
+  padding: 28px;
+  margin: 22px 0;
+
+  box-shadow: 0 5px 18px rgba(20,40,55,.035);
+}
+
+.p3-justification-number {
+  display: grid;
+  place-items: center;
+
+  width: 50px;
+  height: 50px;
+
+  border-radius: 12px;
+
+  background: var(--p3-black);
+  color: var(--p3-green);
+
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.p3-justification-content h3 {
+  margin: 8px 0 15px;
+
+  font-size: 1.45rem;
+  letter-spacing: -.03em;
+}
+
+.p3-justification-content > p {
+  color: #596773;
+  font-size: .95rem;
+  line-height: 1.85;
+}
+
+
+/* METAPHOR CARDS */
+
+.p3-metaphor-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 13px;
+
+  margin-top: 25px;
+}
+
+.p3-metaphor-item {
+  padding: 18px;
+
+  background: #f3f7f7;
+  border: 1px solid var(--p3-border);
+  border-radius: 7px;
+}
+
+.p3-metaphor-item > span {
+  color: #71808a;
+
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.p3-metaphor-item h4 {
+  margin: 9px 0;
+  font-size: 1rem;
+}
+
+.p3-metaphor-item p {
+  margin: 0;
+
+  color: #596773;
+  font-size: .83rem;
+  line-height: 1.7;
+}
+
+
+/* ==========================================
+   12. ENDING SECTION
+========================================== */
+
+.p3-ending {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(85,220,229,.12),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      var(--p3-black),
+      var(--p3-dark)
+    );
+
+  color: #fff;
+  padding: 85px 0;
+}
+
+.p3-ending h2 {
+  font-size: clamp(2.3rem,5.5vw,4.3rem);
+  line-height: 1.1;
+  letter-spacing: -.05em;
+
+  margin: 22px 0;
+}
+
+.p3-ending h2 span {
+  color: var(--p3-green);
+}
+
+.p3-ending .container > p:not(.p3-eyebrow) {
+  max-width: 650px;
+
+  color: #cbd5dd;
+  line-height: 1.8;
+
+  margin-bottom: 28px;
+}
+
+.p3-back-button {
+  display: inline-block;
+
+  padding: 12px 20px;
+
+  border: 1px solid #83909b;
+  border-radius: 5px;
+
+  color: #fff;
+  text-decoration: none;
+
+  font-size: .85rem;
+  font-weight: 700;
+
+  transition: background .2s;
+}
+
+.p3-back-button:hover {
+  background: rgba(255,255,255,.1);
+}
+
+
+/* ==========================================
+   13. RESPONSIVE DESIGN
+========================================== */
+
+@media(max-width:900px) {
+
+  .p3-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .p3-hero-art {
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .p3-info-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .p3-metaphor-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media(max-width:650px) {
+
+  .p3-hero {
+    padding: 65px 0;
+  }
+
+  .p3-hero h1 {
+    font-size: clamp(2.7rem,12vw,4rem);
+  }
+
+  .p3-section {
+    padding: 55px 0;
+  }
+
+  .p3-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .p3-section-side-label {
+    text-align: left;
+  }
+
+  .p3-info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .p3-toc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .p3-sketch-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .p3-metaphor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .p3-showcase,
+  .p3-wireframe-card,
+  .p3-voted-card {
+    padding: 16px;
+  }
+
+  .p3-justification-card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .p3-sketch-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .p3-voted-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+@media(max-width:400px) {
+
+  .p3-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* ==========================================
+   14. ACCESSIBILITY
+========================================== */
+
+@media(prefers-reduced-motion:reduce) {
+
+  .p3-hero-button,
+  .p3-toc-card,
+  .p3-sketch-card,
+  .p3-back-button {
+    transition: none;
+  }
+
+  .p3-hero-button:hover,
+  .p3-toc-card:hover,
+  .p3-sketch-card:hover {
+    transform: none;
+  }
+
+}
