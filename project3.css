@@ -346,6 +346,26 @@ img {
   background: #ffffff;
 }
 
+/* CREATIVE TABLE OF CONTENTS BACKGROUND */
+
+.p3-toc-section {
+  position: relative;
+  background-color: #f2f7f8;
+
+  background-image:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(183,242,122,.12),
+      transparent 28%
+    ),
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 35px,
+      rgba(10,17,27,.025) 36px,
+      transparent 37px
+    );
+}
+
 .p3-toc-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -914,4 +934,25 @@ img {
     transform: none;
   }
 
+}
+
+/* METAPHOR JUSTIFICATION – SKETCH INSPIRED */
+
+.p3-metaphor-section {
+  position: relative;
+
+  background-color: #f2f7f8;
+
+  background-image:
+    radial-gradient(
+      circle at 95% 10%,
+      rgba(183,242,122,.16),
+      transparent 30%
+    ),
+    repeating-linear-gradient(
+      135deg,
+      transparent 0 38px,
+      rgba(10,17,27,.025) 39px,
+      transparent 40px
+    );
 }
