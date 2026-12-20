@@ -822,10 +822,6 @@ img {
     margin: auto;
   }
 
-  .p3-info-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-  }
-
   .p3-metaphor-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -854,10 +850,6 @@ img {
 
   .p3-section-side-label {
     text-align: left;
-  }
-
-  .p3-info-grid {
-    grid-template-columns: 1fr 1fr;
   }
 
   .p3-toc-grid {
@@ -897,9 +889,6 @@ img {
 }
 
 @media(max-width:400px) {
-
-  .p3-info-grid {
-    grid-template-columns: 1fr;
   }
 
 }
