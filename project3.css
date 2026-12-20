@@ -956,3 +956,33 @@ img {
       transparent 40px
     );
 }
+
+/* =====================================
+   FADED SKETCH / BLUEPRINT BACKGROUND
+===================================== */
+
+.p3-sketch-bg {
+  position: relative;
+  isolation: isolate;
+  background-color: #f4f7f7;
+  overflow: hidden;
+}
+
+.p3-sketch-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(244,247,247,0.91),
+      rgba(244,247,247,0.91)
+    ),
+    url("images/sketch-pattern.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+}
