@@ -919,11 +919,6 @@ img {
     width: 100%;
     margin: auto;
   }
-
-  .p3-metaphor-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
 }
 
 @media(max-width:650px) {
@@ -955,10 +950,6 @@ img {
   }
 
   .p3-sketch-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .p3-metaphor-grid {
     grid-template-columns: 1fr;
   }
 
