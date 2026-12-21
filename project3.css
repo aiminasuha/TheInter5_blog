@@ -786,45 +786,122 @@ img {
 }
 
 
-/* METAPHOR CARDS */
+/* =====================================
+   METAPHOR JUSTIFICATION – LIST LAYOUT
+===================================== */
 
-.p3-metaphor-grid {
-  display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: 13px;
+.p3-metaphor-intro {
+  margin-bottom: 28px;
+}
 
+.p3-metaphor-intro h3 {
+  font-size: 1.4rem;
+  margin: 10px 0;
+  letter-spacing: -.025em;
+}
+
+.p3-metaphor-intro p {
+  max-width: 850px;
+  color: #596773;
+  font-size: .95rem;
+  line-height: 1.85;
+}
+
+/* List container */
+
+.p3-metaphor-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
   margin-top: 25px;
 }
 
-.p3-metaphor-item {
-  padding: 18px;
+/* Individual metaphor row */
 
-  background: #f3f7f7;
+.p3-metaphor-row {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+
+  padding: 24px;
+
+  background: #ffffff;
   border: 1px solid var(--p3-border);
-  border-radius: 7px;
+  border-radius: 10px;
+
+  box-shadow: 0 4px 15px rgba(20,40,55,.035);
+
+  transition: transform .2s, box-shadow .2s;
 }
 
-.p3-metaphor-item > span {
-  color: #71808a;
-
-  font-size: .62rem;
-  font-weight: 800;
-  letter-spacing: .1em;
+.p3-metaphor-row:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(20,40,55,.07);
 }
 
-.p3-metaphor-item h4 {
-  margin: 9px 0;
+/* Number block */
+
+.p3-metaphor-number {
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: var(--p3-black);
+  color: var(--p3-green);
+
+  border-radius: 10px;
+
   font-size: 1rem;
+  font-weight: 800;
 }
 
-.p3-metaphor-item p {
+/* Metaphor content */
+
+.p3-metaphor-content > span {
+  color: #71808a;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.p3-metaphor-content h4 {
+  margin: 7px 0 10px;
+  font-size: 1.15rem;
+  letter-spacing: -.02em;
+  color: var(--p3-black);
+}
+
+.p3-metaphor-content p {
   margin: 0;
-
   color: #596773;
-  font-size: .83rem;
-  line-height: 1.7;
+  font-size: .9rem;
+  line-height: 1.8;
 }
 
+/* Mobile layout */
+
+@media(max-width:650px) {
+  .p3-metaphor-row {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 20px;
+  }
+}
+
+/* Accessibility */
+
+@media(prefers-reduced-motion:reduce) {
+  .p3-metaphor-row {
+    transition: none;
+  }
+
+  .p3-metaphor-row:hover {
+    transform: none;
+  }
+}
 
 /* ==========================================
    13. RESPONSIVE DESIGN
